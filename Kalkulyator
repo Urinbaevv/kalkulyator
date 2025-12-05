@@ -1,0 +1,23 @@
+# def calculator(x, y, belgi):
+#     if belgi == "+":
+#         return f"Yig'indisi: {x + y}"
+#     elif belgi == "-":
+#         return f"Ayirmasi: {x - y}"
+#     elif belgi == "*":
+#         return f"Ko'paytmasi: {x * y}"
+#     elif belgi == "/":
+#         return f"Bo'linmasi: {x / y}"
+#     elif belgi == "**":
+#         return f"Darajasi: {x ** y}"
+#     elif belgi == "%":
+#         return f"Qoldiqi: {x % y}"
+#     elif belgi == "√":
+#         return f"Kvadrat ildiz: {x ** 0.5}"
+#     else:
+#         return f"Qiymat xato kiritildi!\nIltimos qaytadan urinib ko'ring!"
+# 
+# x = int(input("x: "))
+# y = int(input("y: "))
+# belgi = input("Belgi(+, -, *, /, **, %, √): ")
+# 
+# print(calculator(x, y, belgi))
